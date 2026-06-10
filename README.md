@@ -1,4 +1,4 @@
-# go-amap-v2
+# go-geobatch
 
 批量地理编码工具：从 Excel 读取地址或经纬度，调用地图开放平台 API 进行编码，并将结果导出为 Excel。
 
@@ -19,7 +19,7 @@
 ## 项目结构
 
 ```
-go-amap-v2/
+go-geobatch/
 ├── cmd/
 │   └── main.go           # 程序入口，配置输入/输出文件与地图服务商
 ├── configs/
