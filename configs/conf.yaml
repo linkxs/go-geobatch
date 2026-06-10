@@ -1,0 +1,12 @@
+# 高德地图
+Amap:
+  key: "高德key"
+  qps: 28
+# 腾讯地图  
+TxMap:  
+  key: "腾讯key"
+  qps: 98
+# 百度地图
+BaiduMap:
+  key: "百度key"
+  qps: 25
